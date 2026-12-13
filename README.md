@@ -18,10 +18,15 @@ Code to be published · PyTorch, SGMSE+, VoiceBank-DEMAND
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [Stock-Price-Forecast](https://github.com/afekTechnion/Stock-Price-Forecast) | Client-server platform that forecasts stock price trends with RNN and LSTM models | TensorFlow/Keras, Tkinter, sockets |
 | [Video-Retrieval-Augmented-Generation-System](https://github.com/afekTechnion/Video-Retrieval-Augmented-Generation-System) | PinPoint AI: semantic search, chat, summaries and quizzes over video lectures with timestamped sources | Whisper, ChromaDB, Gemini, Streamlit |
-| [Connect-Four](https://github.com/afekTechnion/Connect-Four) | Dockerized multiplayer Connect Four with an AI engine service and PostgreSQL | Python, Docker, PostgreSQL |
-| [Tic-tac-toe](https://github.com/afekTechnion/Tic-tac-toe) | Two-player game for MS-DOS with VGA graphics and mouse input | x86 Assembly |
+| [Connect-Four](https://github.com/afekTechnion/Connect-Four) | Dockerized multiplayer Connect Four with an AI engine service, PostgreSQL and unit, integration, security and end-to-end tests | Python, Docker, PostgreSQL |
+
+## Earlier projects (high school)
+
+Built on my own during high school.
+
+- [Stock-Price-Forecast](https://github.com/afekTechnion/Stock-Price-Forecast) – client-server app that forecasts stock price trends with RNN and LSTM models (TensorFlow/Keras, Tkinter)
+- [Tic-tac-toe](https://github.com/afekTechnion/Tic-tac-toe) – two-player MS-DOS game with VGA graphics and mouse input (x86 Assembly)
 
 ## Tech
 
