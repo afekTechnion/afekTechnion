@@ -1,7 +1,6 @@
 # Hi, I'm Afek 👋
 
-M.Sc. Data Science student at the **Technion – Israel Institute of Technology**, interested in computer vision, machine learning and retrieval-augmented generation.
-
+M.Sc. Data Science student at the **Technion – Israel Institute of Technology**, interested in computer vision, deep learning and signal proccessing.
 ## What I work on
 
 - **Computer vision** – measuring how stable modern real-time object detectors are (shift equivariance of NMS-free YOLO models)
